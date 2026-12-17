@@ -1,5 +1,7 @@
 # CD #2: Dingen Voor 2004
 
+[Go to the nicely rendered website](https://richelbilderbeek.github.io/dingenvoor2004/).
+
 My first solo release and a terrible recording. Most songs start with me
 walking from the soundtable to the piano.
 
